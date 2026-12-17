@@ -1,0 +1,20 @@
+{
+  "notes": 2,
+  "checked": 3,
+  "issues": [
+    {
+      "problem": "spelling",
+      "actual": "Notes/Sea Grass.md",
+      "file": "Readme.md",
+      "line": 1,
+      "target": "notes/Sea Grass.md"
+    },
+    {
+      "problem": "spelling",
+      "actual": "Notes/Sea Grass.md",
+      "file": "Readme.md",
+      "line": 2,
+      "target": "sea grass"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casepath"
+description = "Preflight local wiki and Markdown paths for case-sensitive publishing."
+version = "0.1.0"
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+casepath = "casepath:main"
+
+[tool.setuptools]
+py-modules = ["casepath"]
